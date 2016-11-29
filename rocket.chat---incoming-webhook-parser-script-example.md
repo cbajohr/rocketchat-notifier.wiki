@@ -1,4 +1,5 @@
-```javascriptclass Script {
+```javascript
+class Script {
   process_incoming_request({ request }) {
     var content = request.content;
 
